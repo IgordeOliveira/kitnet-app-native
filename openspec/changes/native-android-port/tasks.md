@@ -58,9 +58,9 @@
 
 ## 9. Resumo em PDF e compartilhamento (spec `month-summary-sharing`)
 
-- [ ] 9.1 Adicionar um seed de dados só no build debug (por exemplo, uma ação de debug que insere meses de exemplo, inspirada em `kitnetapp/scripts/seed-months.mjs`). Verificar que ele não existe no build release
-- [ ] 9.2 Ler `src/utils/monthSummary.ts`, `shareMonthSummary.ts`, `shareMonthSummaryHtml.ts` e abrir `examples/resumo-exemplo.pdf`
-- [ ] 9.3 Implementar `MonthSummaryBuilder` (domínio) que usa as partes exatas do rateio (design, decisão 6). Verificar com testes JUnit que proporcional + taxa == subtotal em cada coluna, que os totais do mês estão corretos e que o resultado é nulo quando falta uma conta
+- [x] 9.1 Adicionar um seed de dados só no build debug (por exemplo, uma ação de debug que insere meses de exemplo, inspirada em `kitnetapp/scripts/seed-months.mjs`). Verificar que ele não existe no build release
+- [x] 9.2 Ler `src/utils/monthSummary.ts`, `shareMonthSummary.ts`, `shareMonthSummaryHtml.ts` e abrir `examples/resumo-exemplo.pdf`
+- [x] 9.3 Implementar `MonthSummaryBuilder` (domínio) que usa as partes exatas do rateio (design, decisão 6). Verificar com testes JUnit que proporcional + taxa == subtotal em cada coluna, que os totais do mês estão corretos e que o resultado é nulo quando falta uma conta
 - [ ] 9.4 Implementar `MonthSummaryPdfRenderer` com `PdfDocument` A4: cabeçalho (título, competência, emitido em, ref.), seções Energia/Água com cor de destaque, tabelas "Medição e consumo" e "Rateio do valor", e o bloco escuro "Resumo do mês — valores a pagar". Verificar gerando o PDF de um mês do seed e comparando visualmente com `resumo-exemplo.pdf`
 - [ ] 9.5 Configurar o `FileProvider` (`res/xml/file_paths.xml`, pasta `cache/shared`) e o `ShareLauncher` (arquivo `resumo-AAAA-MM.pdf` sobrescrito, `ACTION_SEND` application/pdf, chooser "Compartilhar <Mês Ano>", erros em diálogo "Compartilhar"). Ligar à ação "Compartilhar" do `MonthActionsDialog`. Verificar no emulador que o chooser abre e que o PDF abre num leitor
 
