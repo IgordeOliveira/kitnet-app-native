@@ -12,17 +12,17 @@
 
 ## 2. Domínio: dinheiro e rateio (spec `bill-split`)
 
-- [ ] 2.1 Ler `src/types/index.ts`, `src/utils/money.ts`, `src/engine/split.ts` e `src/engine/split.test.ts`; rodar `npm run test:split` no kitnetapp e anotar os valores de saída dos casos A e B para usar como referência
+- [x] 2.1 Ler `src/types/index.ts`, `src/utils/money.ts`, `src/engine/split.ts` e `src/engine/split.test.ts`; rodar `npm run test:split` no kitnetapp e anotar os valores de saída dos casos A e B para usar como referência
 - [x] 2.2 Criar os modelos `UtilityType`, `Entry`, `SplitInput`, `SplitResult` e `AppSettings` em `domain/model`. Verificar que compilam sem nenhum import `android.*`
-- [ ] 2.3 Implementar `Money` em centavos (`fromDecimal`, `toDecimal`, `allocate(weights)` com distribuição dos centavos que sobram igual ao Dinero, e escala de pesos decimais). Verificar com testes JUnit: allocate(5995,[1,1]) = [2998,2997]; pesos 55/32.5 escalados; soma das partes == total
-- [ ] 2.4 Implementar `SplitCalculator.calculate` e `calcKitnetConsumption`/`calcHouseConsumption` conforme a spec. Verificar com testes JUnit que portam os 4 casos de `split.test.ts`, mais os cenários da spec (kitnet > total, consumo 0, taxa com centavo ímpar), todos com kitnet + casa == fatura
+- [x] 2.3 Implementar `Money` em centavos (`fromDecimal`, `toDecimal`, `allocate(weights)` com distribuição dos centavos que sobram igual ao Dinero, e escala de pesos decimais). Verificar com testes JUnit: allocate(5995,[1,1]) = [2998,2997]; pesos 55/32.5 escalados; soma das partes == total
+- [x] 2.4 Implementar `SplitCalculator.calculate` e `calcKitnetConsumption`/`calcHouseConsumption` conforme a spec. Verificar com testes JUnit que portam os 4 casos de `split.test.ts`, mais os cenários da spec (kitnet > total, consumo 0, taxa com centavo ímpar), todos com kitnet + casa == fatura
 
 ## 3. Domínio: parsing, formatação e validação (spec `utility-entries`)
 
-- [ ] 3.1 Ler `src/engine/validations.ts`, `src/utils/format.ts` e `src/utils/entries.ts`
-- [ ] 3.2 (formatCurrency, formatConsumption, formatMonthYear e utilityLabel já estão em `domain/format/Formatters.kt`; falta o resto) Implementar `parseMoney`, `parseConsumption`, `maskMoneyInput`, `formatCurrency` (pt-BR fixo), `formatConsumption` (kWh/m³), `formatMonthYear` e `utilityLabel`. Verificar com testes JUnit: "43790" → "R$ 437,90"; "1.234,5" → 1234.5; "45.5" → 45.5; "0" → ""
-- [ ] 3.3 Implementar `getPreviousPeriod` e `getPreviousReadingForPeriod`. Verificar com testes JUnit cobrindo a virada Jan→Dez e leitura ≤ 0 → nula
-- [ ] 3.4 Implementar `EntryValidator.validate(values, existing, editingId)` com as mesmas mensagens em português do original e na mesma ordem. Verificar com testes JUnit para cada mensagem da spec, incluindo o duplicado e o caso de edição sem duplicado
+- [x] 3.1 Ler `src/engine/validations.ts`, `src/utils/format.ts` e `src/utils/entries.ts`
+- [x] 3.2 (formatCurrency, formatConsumption, formatMonthYear e utilityLabel já estão em `domain/format/Formatters.kt`; falta o resto) Implementar `parseMoney`, `parseConsumption`, `maskMoneyInput`, `formatCurrency` (pt-BR fixo), `formatConsumption` (kWh/m³), `formatMonthYear` e `utilityLabel`. Verificar com testes JUnit: "43790" → "R$ 437,90"; "1.234,5" → 1234.5; "45.5" → 45.5; "0" → ""
+- [x] 3.3 Implementar `getPreviousPeriod` e `getPreviousReadingForPeriod`. Verificar com testes JUnit cobrindo a virada Jan→Dez e leitura ≤ 0 → nula
+- [x] 3.4 Implementar `EntryValidator.validate(values, existing, editingId)` com as mesmas mensagens em português do original e na mesma ordem. Verificar com testes JUnit para cada mensagem da spec, incluindo o duplicado e o caso de edição sem duplicado
 
 ## 4. Persistência (spec `utility-entries` — persistência e unicidade)
 
