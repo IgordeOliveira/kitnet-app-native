@@ -44,10 +44,10 @@
 
 ## 7. Histórico e cartões de mês (spec `monthly-history`)
 
-- [ ] 7.1 Ler `src/components/MonthGroup.tsx`, `src/utils/monthActions.ts` e `app/(tabs)/history.tsx`
-- [ ] 7.2 Implementar no domínio `groupEntriesByMonth`, `monthStatus` e `combinedAmounts`. Verificar com testes JUnit: ordem decrescente, os 4 status e a soma só das contas lançadas
-- [ ] 7.3 Implementar os composables `MonthCard` e `CurrentMonthBanner` (título do mês em caixa alta + ano, status, linhas energia/água com Kitnet/Casa, totais) e `MonthActionsDialog` (Editar / Compartilhar se elegível / Cancelar, com as mensagens da spec), com clique e clique longo. Verificar com `@Preview` de um mês completo e de um incompleto
-- [ ] 7.4 Implementar `HistoryScreen` + ViewModel: título "Controle de consumo", banner do mês atual, "MESES ANTERIORES (N)", paginação em lotes de 4 ao chegar no fim da `LazyColumn`, rodapés "Carregando mais meses..."/"Todos os meses carregados." e texto de vazio. Verificar no emulador com cerca de 10 meses de dados (seed de debug, ver 9.1) que a lista carrega em lotes
+- [x] 7.1 Ler `src/components/MonthGroup.tsx`, `src/utils/monthActions.ts` e `app/(tabs)/history.tsx`
+- [x] 7.2 Implementar no domínio `groupEntriesByMonth`, `monthStatus` e `combinedAmounts`. Verificar com testes JUnit: ordem decrescente, os 4 status e a soma só das contas lançadas
+- [x] 7.3 Implementar os composables `MonthCard` e `CurrentMonthBanner` (título do mês em caixa alta + ano, status, linhas energia/água com Kitnet/Casa, totais) e `MonthActionsDialog` (Editar / Compartilhar se elegível / Cancelar, com as mensagens da spec), com clique e clique longo. Verificar com `@Preview` de um mês completo e de um incompleto
+- [x] 7.4 Implementar `HistoryScreen` + ViewModel: título "Controle de consumo", banner do mês atual, "MESES ANTERIORES (N)", paginação em lotes de 4 ao chegar no fim da `LazyColumn`, rodapés "Carregando mais meses..."/"Todos os meses carregados." e texto de vazio. Verificar no emulador com cerca de 10 meses de dados (seed de debug, ver 9.1) que a lista carrega em lotes
 
 ## 8. Telas Início e Editar mês, e navegação
 
