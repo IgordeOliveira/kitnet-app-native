@@ -52,9 +52,9 @@
 ## 8. Telas Início e Editar mês, e navegação
 
 - [x] 8.1 Ler `app/(tabs)/index.tsx`, `src/components/CollapsibleLaunchHeader.tsx`, `src/hooks/useCollapsibleHeader.ts`, `HeaderGeometryBackground.tsx` e `app/_layout.tsx`
-- [ ] 8.2 Criar `AppNavHost` com as rotas `home`, `history` e `editMonth/{year}/{month}` (o editMonth com top bar "Editar mês"/nome do mês e botão voltar). Verificar no emulador a navegação de ida e volta entre as três telas
-- [ ] 8.3 Implementar `HomeScreen` + ViewModel: header com "MonthPicker", cartões Energia/Água (desabilitados com "Já lançado" ou "Já lançado (Mês Ano)", estado "Mês já lançado"), formulário inline ao escolher o tipo com `BackHandler`, header colapsável ao rolar e travado com o formulário aberto, e a lista "HISTÓRICO" (banner atual, mês selecionado destacado, 2 meses recentes, atalho "Ver historico completo +N meses", textos de vazio). Verificar no emulador os cenários da spec `monthly-history` "Resumo na tela inicial" e da spec `utility-entries` "Criar lançamento a partir do mês selecionado"
-- [ ] 8.4 Implementar `EditMonthScreen`: cabeçalho "EDITAR LANÇAMENTO" + período, cartões Energia/Água lado a lado com selo "Lançado", formulário de edição ou de novo lançamento para o mês, e excluir. Verificar no emulador os cenários "Excluir" e "Completar mês pela edição"
+- [x] 8.2 Criar `AppNavHost` com as rotas `home`, `history` e `editMonth/{year}/{month}` (o editMonth com top bar "Editar mês"/nome do mês e botão voltar). Verificar no emulador a navegação de ida e volta entre as três telas
+- [x] 8.3 Implementar `HomeScreen` + ViewModel: header com "MonthPicker", cartões Energia/Água (desabilitados com "Já lançado" ou "Já lançado (Mês Ano)", estado "Mês já lançado"), formulário inline ao escolher o tipo com `BackHandler`, header colapsável ao rolar e travado com o formulário aberto, e a lista "HISTÓRICO" (banner atual, mês selecionado destacado, 2 meses recentes, atalho "Ver historico completo +N meses", textos de vazio). Verificar no emulador os cenários da spec `monthly-history` "Resumo na tela inicial" e da spec `utility-entries` "Criar lançamento a partir do mês selecionado"
+- [x] 8.4 Implementar `EditMonthScreen`: cabeçalho "EDITAR LANÇAMENTO" + período, cartões Energia/Água lado a lado com selo "Lançado", formulário de edição ou de novo lançamento para o mês, e excluir. Verificar no emulador os cenários "Excluir" e "Completar mês pela edição"
 
 ## 9. Resumo em PDF e compartilhamento (spec `month-summary-sharing`)
 
