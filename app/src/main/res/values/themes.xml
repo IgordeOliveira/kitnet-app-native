@@ -1,0 +1,6 @@
+<resources>
+    <!-- Tema da janela; as cores do app ficam no tema Compose (ui/theme). -->
+    <style name="Theme.Consumo" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/header_surface</item>
+    </style>
+</resources>
