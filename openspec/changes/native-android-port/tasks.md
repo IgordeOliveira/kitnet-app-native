@@ -38,9 +38,9 @@
 
 ## 6. Formulário de lançamento (spec `utility-entries`)
 
-- [ ] 6.1 Ler `src/components/EntryForm.tsx`, `LaunchFormCard.tsx` e `src/hooks/useSplit.ts`
-- [ ] 6.2 Implementar `EntryFormViewModel`/estado: valores iniciais (novo com a última taxa e a leitura anterior pré-preenchidas, ou edição com os valores do lançamento), flag de leitura anterior editada pelo usuário, prévia derivada, validação exibida só após tentativa, salvar (insert/update + saveLastFee) e excluir. Verificar com testes JUnit do ViewModel usando repositórios fake: pré-preenchimentos, a leitura anterior não é sobrescrita depois de editada, e salvar grava a última taxa
-- [ ] 6.3 Implementar o composable `EntryForm` com as seções "Conta da Casa" (consumo total, Valor total, Taxa de Serviço com máscara) e "Kitnet" (leitura anterior/atual), erros, prévia (consumos com a conta, `RatioBar`, `SplitPreviewCard`), botão Salvar e "Excluir lançamento" na edição, tudo dentro de um cartão com cabeçalho do tipo e botão voltar. Verificar no emulador: digitar o caso A mostra R$ 73,00 / R$ 127,00 e salvar com leitura atual < anterior mostra o erro
+- [x] 6.1 Ler `src/components/EntryForm.tsx`, `LaunchFormCard.tsx` e `src/hooks/useSplit.ts`
+- [x] 6.2 Implementar `EntryFormViewModel`/estado: valores iniciais (novo com a última taxa e a leitura anterior pré-preenchidas, ou edição com os valores do lançamento), flag de leitura anterior editada pelo usuário, prévia derivada, validação exibida só após tentativa, salvar (insert/update + saveLastFee) e excluir. Verificar com testes JUnit do ViewModel usando repositórios fake: pré-preenchimentos, a leitura anterior não é sobrescrita depois de editada, e salvar grava a última taxa
+- [x] 6.3 Implementar o composable `EntryForm` com as seções "Conta da Casa" (consumo total, Valor total, Taxa de Serviço com máscara) e "Kitnet" (leitura anterior/atual), erros, prévia (consumos com a conta, `RatioBar`, `SplitPreviewCard`), botão Salvar e "Excluir lançamento" na edição, tudo dentro de um cartão com cabeçalho do tipo e botão voltar. Verificar no emulador: digitar o caso A mostra R$ 73,00 / R$ 127,00 e salvar com leitura atual < anterior mostra o erro
 
 ## 7. Histórico e cartões de mês (spec `monthly-history`)
 
