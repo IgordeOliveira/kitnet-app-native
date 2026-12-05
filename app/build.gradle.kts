@@ -25,7 +25,9 @@ android {
         release {
             optimization {
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+                // Escopo padrão ("**"). Com packageScope = androidx/kotlin/kotlinx (template do AGP 9.5),
+                // o R8 movia kotlin.collections.CollectionsKt__IteratorsKt para fora do pacote da sua
+                // superclasse package-private e o release quebrava ao abrir (IllegalAccessError).
             }
         }
     }

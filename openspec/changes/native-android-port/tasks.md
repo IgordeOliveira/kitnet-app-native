@@ -66,8 +66,8 @@
 
 ## 10. Verificação integrada
 
-- [ ] 10.1 Rodar `gradlew testDebugUnitTest connectedDebugAndroidTest assembleRelease` e verificar que tudo passa e que o APK release (com R8) abre sem crash
-- [ ] 10.2 Fazer um roteiro manual de paridade lado a lado com o app Expo: lançar os mesmos 3 meses (energia + água) nos dois apps e verificar que os valores kitnet/casa por conta e os totais são idênticos (tolerância de R$ 0,01 por conta, ver design.md, decisão 1), e que os PDFs têm o mesmo conteúdo (salvo a correção de arredondamento documentada)
+- [x] 10.1 Rodar `gradlew testDebugUnitTest connectedDebugAndroidTest assembleRelease` e verificar que tudo passa e que o APK release (com R8) abre sem crash
+- [x] 10.2 Fazer um roteiro manual de paridade lado a lado com o app Expo: lançar os mesmos 3 meses (energia + água) nos dois apps e verificar que os valores kitnet/casa por conta e os totais são idênticos (tolerância de R$ 0,01 por conta, ver design.md, decisão 1), e que os PDFs têm o mesmo conteúdo (salvo a correção de arredondamento documentada)
 
 ## Workflow follow-up
 
