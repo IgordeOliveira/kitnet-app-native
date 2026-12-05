@@ -7,8 +7,8 @@
 - [x] 1.1 Ler `kitnetapp/package.json`, `app.json` e `src/theme/index.ts` para levantar o nome, as cores e os assets; verificar que existe uma lista do que precisa ser trazido (ícones, fonte, cores)
 - [x] 1.2 Atualizar `gradle/libs.versions.toml` e `app/build.gradle.kts` com: plugin Compose compiler, Compose BOM, Material 3, Activity Compose, Navigation Compose, Lifecycle ViewModel/Runtime Compose, Room (runtime, ktx, compiler via KSP), Coroutines e JUnit/coroutines-test. Remover AppCompat/Material Components. Verificar com `gradlew assembleDebug` sem erros
 - [x] 1.3 Definir `namespace`/`applicationId` como `com.igoroliveiradev.consumo`, mover os testes de exemplo para o novo pacote e definir `app_name` = "Controle de consumo". Verificar com `gradlew assembleDebug` e com o nome do pacote no APK (`aapt dump badging` ou o Build Analyzer)
-- [ ] 1.4 Criar `ConsumoApplication` (com `AppContainer` vazio), `MainActivity` (`ComponentActivity` + `enableEdgeToEdge` + `setContent`) e registrá-las no `AndroidManifest.xml`. Verificar que o app instala e abre uma tela Compose em branco no emulador
-- [ ] 1.5 Copiar os ícones adaptativos de `kitnetapp/assets` (foreground, background, monochrome) para `res/mipmap-*`/`drawable` e adicionar a fonte Inter (400/500/600/700) em `res/font`. Verificar que o ícone aparece no launcher do emulador
+- [x] 1.4 Criar `ConsumoApplication` (com `AppContainer` vazio), `MainActivity` (`ComponentActivity` + `enableEdgeToEdge` + `setContent`) e registrá-las no `AndroidManifest.xml`. Verificar que o app instala e abre uma tela Compose em branco no emulador
+- [x] 1.5 Copiar os ícones adaptativos de `kitnetapp/assets` (foreground, background, monochrome) para `res/mipmap-*`/`drawable` e adicionar a fonte Inter (400/500/600/700) em `res/font`. Verificar que o ícone aparece no launcher do emulador
 
 ## 2. Domínio: dinheiro e rateio (spec `bill-split`)
 
@@ -67,7 +67,7 @@
 ## 10. Verificação integrada
 
 - [ ] 10.1 Rodar `gradlew testDebugUnitTest connectedDebugAndroidTest assembleRelease` e verificar que tudo passa e que o APK release (com R8) abre sem crash
-- [ ] 10.2 Fazer um roteiro manual de paridade lado a lado com o app Expo: lançar os mesmos 3 meses (energia + água) nos dois apps e verificar que os valores kitnet/casa por conta e os totais são idênticos, e que os PDFs têm o mesmo conteúdo (salvo a correção de arredondamento documentada)
+- [ ] 10.2 Fazer um roteiro manual de paridade lado a lado com o app Expo: lançar os mesmos 3 meses (energia + água) nos dois apps e verificar que os valores kitnet/casa por conta e os totais são idênticos (tolerância de R$ 0,01 por conta, ver design.md, decisão 1), e que os PDFs têm o mesmo conteúdo (salvo a correção de arredondamento documentada)
 
 ## Workflow follow-up
 
