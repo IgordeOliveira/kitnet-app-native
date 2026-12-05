@@ -26,9 +26,9 @@
 
 ## 4. Persistência (spec `utility-entries` — persistência e unicidade)
 
-- [ ] 4.1 Ler `src/db/schema.ts`, `src/db/migrations/*.sql`, `src/db/entries.ts`, `src/db/settings.ts` e `src/store/*.ts`
-- [ ] 4.2 Criar `EntryEntity` (tabela `entries`, índice único `type, month, year`), `SettingEntity` (`settings` key/value), os DAOs (`observeAll` ordenado por ano/mês desc, `getById`, `insert` ABORT, `update`, `delete`, `getSetting`/`upsert`) e `AppDatabase` versão 1. Verificar com `gradlew assembleDebug` (o KSP gera o código) e com o schema exportado em `app/schemas`
-- [ ] 4.3 Criar `EntriesRepository` (Flow de `Entry`, add/update/remove, geração de id `timestamp-random`) e `SettingsRepository` (`lastFee(type)`, `saveLastFee`), e ligar os dois no `AppContainer`. Verificar com teste instrumentado Room in-memory: inserir, listar ordenado, rejeitar duplicado, salvar e ler a última taxa
+- [x] 4.1 Ler `src/db/schema.ts`, `src/db/migrations/*.sql`, `src/db/entries.ts`, `src/db/settings.ts` e `src/store/*.ts`
+- [x] 4.2 Criar `EntryEntity` (tabela `entries`, índice único `type, month, year`), `SettingEntity` (`settings` key/value), os DAOs (`observeAll` ordenado por ano/mês desc, `getById`, `insert` ABORT, `update`, `delete`, `getSetting`/`upsert`) e `AppDatabase` versão 1. Verificar com `gradlew assembleDebug` (o KSP gera o código) e com o schema exportado em `app/schemas`
+- [x] 4.3 Criar `EntriesRepository` (Flow de `Entry`, add/update/remove, geração de id `timestamp-random`) e `SettingsRepository` (`lastFee(type)`, `saveLastFee`), e ligar os dois no `AppContainer`. Verificar com teste instrumentado Room in-memory: inserir, listar ordenado, rejeitar duplicado, salvar e ler a última taxa
 
 ## 5. Tema e componentes base
 
