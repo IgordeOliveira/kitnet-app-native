@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pastas expostas pelo FileProvider (authority ${applicationId}.fileprovider).
+     Só cacheDir/shared/, onde ficam os PDFs do resumo mensal (resumo-AAAA-MM.pdf). -->
+<paths>
+    <cache-path name="shared" path="shared/" />
+</paths>
