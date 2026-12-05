@@ -32,9 +32,9 @@
 
 ## 5. Tema e componentes base
 
-- [ ] 5.1 Criar `ui/theme` com a paleta do original (primary #D4A106, secondary #1A73C7, background #F6F9FC, surfaces de energia/água, header #E8F2FC, error #B3261E), tipografia Inter e cantos arredondados. Verificar com um `@Preview` renderizando cores e tipos
-- [ ] 5.2 Ler `src/components/MonthPicker.tsx` e implementar o `MonthPicker` (chip com calendário que abre um diálogo com setas de ano, limitado ao ano atual, e grade de 12 meses). Verificar no preview e no emulador que escolher Mar/2025 dispara o callback com (2, 2025)
-- [ ] 5.3 Ler `RatioBar.tsx` e `SplitPreviewCard.tsx` e implementar `RatioBar` ("Kitnet: N% do consumo total") e `SplitPreviewCard` (KITNET | CASA). Verificar com `@Preview` usando o caso A (35%, R$ 73,00 / R$ 127,00)
+- [x] 5.1 Criar `ui/theme` com a paleta do original (primary #D4A106, secondary #1A73C7, background #F6F9FC, surfaces de energia/água, header #E8F2FC, error #B3261E), tipografia Inter e cantos arredondados. Verificar com um `@Preview` renderizando cores e tipos
+- [x] 5.2 Ler `src/components/MonthPicker.tsx` e implementar o `MonthPicker` (chip com calendário que abre um diálogo com setas de ano, limitado ao ano atual, e grade de 12 meses). Verificar no preview e no emulador que escolher Mar/2025 dispara o callback com (2, 2025)
+- [x] 5.3 Ler `RatioBar.tsx` e `SplitPreviewCard.tsx` e implementar `RatioBar` ("Kitnet: N% do consumo total") e `SplitPreviewCard` (KITNET | CASA). Verificar com `@Preview` usando o caso A (35%, R$ 73,00 / R$ 127,00)
 
 ## 6. Formulário de lançamento (spec `utility-entries`)
 
