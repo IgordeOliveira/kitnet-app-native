@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.ui.Modifier
+import com.igoroliveiradev.consumo.ui.navigation.AppNavHost
 import com.igoroliveiradev.consumo.ui.theme.ConsumoTheme
 
 class MainActivity : ComponentActivity() {
@@ -15,12 +16,13 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            // AppNavHost entra no grupo 8.
             ConsumoTheme {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background,
-                ) {}
+                ) {
+                    AppNavHost()
+                }
             }
         }
     }
